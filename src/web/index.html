@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f1ea">
+<title>Antigravity Accounts</title>
+<link rel="icon" href="/img/logo.png">
+<link rel="stylesheet" href="/app.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+
+<svg class="defs" aria-hidden="true" width="0" height="0">
+  <defs>
+    <linearGradient id="g-good" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4fd6a2"/><stop offset="1" stop-color="#159a6c"/></linearGradient>
+    <linearGradient id="g-warn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc85a"/><stop offset="1" stop-color="#e3870f"/></linearGradient>
+    <linearGradient id="g-bad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a6e"/><stop offset="1" stop-color="#d8382f"/></linearGradient>
+    <linearGradient id="g-muted" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9bcb1"/><stop offset="1" stop-color="#9c8f84"/></linearGradient>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="brand">
+    <div class="ag-logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3L4 19h4.2l1.6-3.4h4.4L15.8 19H20L12 3z"/>
+        <path d="M10.8 12.6L12 9.8l1.2 2.8"/>
+      </svg>
+    </div>
+    <div class="brand-t"><b>Antigravity Accounts</b><span id="sub">Loading…</span></div>
+  </div>
+  <div class="tools">
+    <button class="icon-btn" id="btn-refresh" data-act="refresh" title="Refresh usage" aria-label="Refresh usage">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+    </button>
+    <button class="icon-btn" id="btn-theme" data-act="theme" title="Toggle theme" aria-label="Toggle theme">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main" aria-live="polite">
+  <div class="boot"><span class="spinner"></span></div>
+</main>
+
+<footer class="bottom">
+  <button class="btn primary" id="btn-add" data-act="add-account"><span class="i-plus"></span>Add account</button>
+  <button class="btn ghost" id="btn-secondary" data-act="secondary-action">Smart switch</button>
+</footer>
+
+<div id="toasts" aria-live="polite"></div>
+<div id="layer"></div>
+</body>
+</html>

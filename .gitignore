@@ -1,0 +1,22 @@
+# Local build outputs & third-party engine sources (fetched by install.ps1)
+engine/
+bin/
+
+# Local runtime state & caches (never commit personal config or history)
+state/
+.work/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Safety guards: never commit OAuth tokens or account snapshots
+vault.json
+accounts.json
+registry.json
+quota-cache.json
+antigravity-oauth-token
+jetski-standalone-oauth-token
+*.dat
+.env

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="GeminiSwitcherX — Antigravity CLI multi-account switcher and quota dashboard">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f2ec"/>
+      <stop offset="55%" stop-color="#f1ebe3"/>
+      <stop offset="100%" stop-color="#e8e2f6"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5d8ef8"/>
+      <stop offset="100%" stop-color="#2447a8"/>
+    </linearGradient>
+    <linearGradient id="good" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4fd6a2"/>
+      <stop offset="100%" stop-color="#159a6c"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#2a211b" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="140" cy="40" r="180" fill="#8cb4ff" opacity="0.22"/>
+  <circle cx="1080" cy="280" r="200" fill="#8edac4" opacity="0.24"/>
+
+  <!-- Left brand & copy -->
+  <g transform="translate(64, 62)">
+    <rect x="0" y="0" width="64" height="64" rx="18" fill="url(#accent)" filter="url(#shadow)"/>
+    <path d="M18 47 L32 16 L46 47 M24 37 L40 37" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="84" y="34" font-family="Segoe UI, system-ui, sans-serif" font-size="38" font-weight="750" fill="#231c17" letter-spacing="-0.8">GeminiSwitcherX</text>
+    <text x="84" y="60" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600" fill="#3662d4">AGY Accounts · Antigravity CLI Switcher</text>
+
+    <text x="0" y="114" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="600" fill="#2a211b">Swap Google Antigravity CLI accounts in one click.</text>
+    <text x="0" y="146" font-family="Segoe UI, system-ui, sans-serif" font-size="15.5" fill="#5f544b">Live 5-hour &amp; weekly quota dials · Gemini &amp; Claude/GPT pools · Auto-switch · Windows local-only</text>
+
+    <g transform="translate(0, 174)">
+      <rect x="0" y="0" width="166" height="34" rx="17" fill="#2447a8"/>
+      <text x="83" y="22" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="650" fill="#ffffff">Win → "agy" App</text>
+      <rect x="180" y="0" width="178" height="34" rx="17" fill="#ffffff" stroke="#d8cfc5"/>
+      <text x="269" y="22" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="600" fill="#2a211b">agysw switch work</text>
+    </g>
+  </g>
+
+  <!-- Right mini dashboard preview card -->
+  <g transform="translate(770, 36)" filter="url(#shadow)">
+    <rect x="0" y="0" width="370" height="248" rx="24" fill="#fffdf9" stroke="#ffffff" stroke-width="2"/>
+    <rect x="22" y="20" width="40" height="40" rx="12" fill="url(#accent)"/>
+    <text x="42" y="47" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="700" fill="#ffffff">P</text>
+    <text x="74" y="38" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700" fill="#231c17">Personal</text>
+    <text x="74" y="56" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" fill="#6b6057">personal@example.com · Pro</text>
+    <rect x="274" y="26" width="74" height="24" rx="12" fill="#e2f4eb"/>
+    <circle cx="288" cy="38" r="4" fill="#17945f"/>
+    <text x="299" y="42" font-family="Segoe UI, system-ui, sans-serif" font-size="10" font-weight="700" fill="#0d6b44" letter-spacing="0.8">IN USE</text>
+
+    <!-- 5h Dial -->
+    <g transform="translate(22, 78)">
+      <rect x="0" y="0" width="156" height="148" rx="18" fill="#f7f2ec" stroke="#ece5dc"/>
+      <text x="78" y="24" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#8a7d72" letter-spacing="1.4">5-HOUR SESSION</text>
+      <circle cx="78" cy="80" r="38" fill="none" stroke="#e4dcd2" stroke-width="9"/>
+      <circle cx="78" cy="80" r="38" fill="none" stroke="url(#good)" stroke-width="9" stroke-linecap="round" stroke-dasharray="58 240" transform="rotate(-90 78 80)"/>
+      <text x="78" y="84" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="700" fill="#231c17">24%</text>
+      <text x="78" y="98" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="8.5" font-weight="700" fill="#8a7d72" letter-spacing="1">USED</text>
+      <text x="78" y="136" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" fill="#5f544b">Resets in 3h 40m</text>
+    </g>
+
+    <!-- Weekly Dial -->
+    <g transform="translate(192, 78)">
+      <rect x="0" y="0" width="156" height="148" rx="18" fill="#f7f2ec" stroke="#ece5dc"/>
+      <text x="78" y="24" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#8a7d72" letter-spacing="1.4">THIS WEEK</text>
+      <circle cx="78" cy="80" r="38" fill="none" stroke="#e4dcd2" stroke-width="9"/>
+      <circle cx="78" cy="80" r="38" fill="none" stroke="url(#good)" stroke-width="9" stroke-linecap="round" stroke-dasharray="90 240" transform="rotate(-90 78 80)"/>
+      <text x="78" y="84" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="700" fill="#231c17">38%</text>
+      <text x="78" y="98" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="8.5" font-weight="700" fill="#8a7d72" letter-spacing="1">USED</text>
+      <text x="78" y="136" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" fill="#5f544b">Resets Wed 3:20 PM</text>
+    </g>
+  </g>
+</svg>
